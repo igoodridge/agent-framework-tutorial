@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "agent-frameworks-tutorial"
+version = "0.1.0"
+description = ""
+authors = ["ruek <ruek@novonordisk.com>"]
+readme = "README.md"
+packages = [{ include = "af_tutorial", from = "." }]
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+pyautogen = "^0.2.28"
+jupyterlab = "^4.2.1"
+notebook = "^7.2.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
